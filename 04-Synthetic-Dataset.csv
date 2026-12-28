@@ -1,0 +1,19 @@
+id,soalan,jawapan,alasan
+P01,D1,11101100,"Saya songsang semua bit dan berhenti; tambah satu tidak diperlukan."
+P01,D2,234,"Saya jumlah semua pemberat bit sebagai unsigned."
+P01,D3,Ya,"Dua operand positif menghasilkan MSB 1."
+P02,D1,11101101,"Songsang 00010011 dan tambah 1."
+P02,D2,-106,"MSB ialah tanda negatif dan tujuh bit baki ialah magnitud 106."
+P02,D3,Tidak,"Tiada carry-out jadi tiada signed overflow."
+P03,D1,11101101,"Songsang 00010011 dan tambah 1."
+P03,D2,-22,"Nilai unsigned 234 ditolak 256."
+P03,D3,Ya,"112 + 32 = 144 melebihi 127."
+P04,D1,11101100,
+P04,D2,,
+P04,D3,Ya,"Signed overflow mesti ada carry-out; saya anggap carry-out berlaku."
+P05,D1,101010,""
+P05,D2,-22,
+P05,D3,,
+P06,D1,,
+P06,D2,-106,"MSB tanda negatif; tujuh bit baki ialah magnitud 106."
+P06,D3,Tidak,"Tiada carry-out jadi tiada signed overflow."
