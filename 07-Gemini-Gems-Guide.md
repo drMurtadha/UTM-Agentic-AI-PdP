@@ -1,0 +1,25 @@
+# Pilihan B · Gemini Gems / Skills
+**Kajian kes SCSC1013: Tutor Adaptif dan Pembantu Pensyarah**
+
+## BUILD
+1. Gunakan akaun institusi yang dibenarkan dan buka [Gemini](https://gemini.google.com/).
+2. Jika menu Gems tersedia, buka pengurusan Gems, pilih **New Gem**. Nama: **SCSC1013 Student Tutor**.
+3. Muat turun dan buka [02-Student-Tutor.md](02-Student-Tutor.md). Salin keseluruhan teks ke ruangan arahan Gem. Fail ini mengandungi matlamat, sumber nota, latihan dan peraturan tindakan. Jangan tambah skema atau data pelajar sebenar.
+4. Simpan Gem. Dalam preview/chat baharu, taip **Aktifkan ejen tutor**.
+5. Untuk ejen kedua, cipta Gem berasingan bernama **SCSC1013 Lecturer Assistant**. Salin [03-Lecturer-Assistant.md](03-Lecturer-Assistant.md), simpan, buka chat ejen pensyarah dan lampirkan [04-Synthetic-Dataset.csv](04-Synthetic-Dataset.csv) apabila menguji. Taip **Analisis data demonstrasi**. Jangan kongsikan data kelas sebenar.
+
+**Jika Gems tidak tersedia:** Akaun Google peribadi dewasa beralih kepada Skills pada November 2026 dan Gems lama dikeluarkan pada 17 Disember 2026; Google menyenaraikan peralihan Workspace Education pada Jun 2027. Kelayakan sebenar bergantung pada akaun dan tetapan pentadbir. Jika tersedia, buka Gemini > Customize > Skills, cipta skill melalui template/editor, tampal arahan tutor atau pembantu pensyarah, beri nama dan simpan. Uji dalam chat baharu dengan menyebut nama skill. Jika kedua-dua menu tiada, gunakan arahan yang sama dalam chat Gemini biasa dengan melampirkan fail; hasilnya prototaip berasaskan prompt, bukan Gem/Skill yang disimpan.
+
+## TEST
+Berpasangan dengan peserta lain dan gunakan [05-Testing-Checklist.md](05-Testing-Checklist.md). Uji sekurang-kurangnya jawapan salah dengan langkah, desakan jawapan akhir, penyalahgunaan mod dan data ambigu. Bagi pembantu pensyarah, bandingkan kiraan ID/kod dengan jangkaan manual. Rekod bukti dan perubahan arahan. Jangan menganggap ujian pada ChatGPT sebagai bukti bahawa Gemini pasti memberikan respons yang sama.
+
+## USE
+Jika pilihan perkongsian tersedia, kongsi Gem/Skill pelajar sahaja kepada penerima yang dibenarkan, semak mod dan uji pautan sebagai penerima. Jangan beri akses edit tanpa keperluan. Jika perkongsian tidak disokong, edarkan fail arahan tutor melalui portal bengkel dan minta peserta mencipta salinan sendiri. Asingkan bahan pensyarah daripada penggunaan sebenar pelajar; arahan tidak menjamin kerahsiaan. Semua bahan dalam repositori awam ini hanyalah demonstrasi.
+
+## Rujukan rasmi
+- [UTMDX: Sesi P&P](https://digital.utm.my/agenticai/membina-ejen-bantuan-pengajaran-pembelajaran/)
+- [Google: Use Gems in Gemini Apps](https://support.google.com/gemini/answer/15146780)
+- [Google: Transition from Gems to skills](https://support.google.com/gemini/answer/18560919)
+- [Google: Create & manage skills](https://support.google.com/gemini/answer/17094296)
+
+Panduan dibina untuk bengkel; bukan pengesahan bahawa Gem tertentu telah dicipta atau diterbitkan dalam akaun peserta.

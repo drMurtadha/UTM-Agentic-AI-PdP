@@ -23,6 +23,18 @@ Bahan demonstrasi bagi sesi *Membina dan menguji ejen bantuan Pengajaran & Pembe
 ### Apakah yang dibina?
 Prototaip ejen perbualan berpandukan matlamat yang menilai input, memilih tindakan, menyesuaikan petunjuk dan menyemak hasil. Ia tidak menjalankan tugas latar belakang, tidak mengakses LMS dan tidak membuat keputusan akademik secara autonomi.
 
+### Pilihan platform tambahan · Build → Test → Use
+Laluan ChatGPT di atas kekal tersedia sebagai Pilihan A. Program rasmi [Sesi P&P UTMDX](https://digital.utm.my/agenticai/membina-ejen-bantuan-pengajaran-pembelajaran/) menggunakan Gemini dan NotebookLM. Peserta boleh memilih laluan berikut atau membandingkan platform:
+
+| Platform | Panduan | Hasil peserta |
+| --- | --- | --- |
+| **A · ChatGPT** | Arahan asal di atas | Tutor adaptif dan pembantu diagnostik |
+| **B · Gemini Gems / Skills** | [07-Gemini-Gems-Guide.md](07-Gemini-Gems-Guide.md) | Dua ejen yang dibina dan diuji secara berasingan |
+| **C · NotebookLM / Gemini Notebook** | [08-NotebookLM-Guide.md](08-NotebookLM-Guide.md), [09-NotebookLM-Knowledge.md](09-NotebookLM-Knowledge.md) | Pembantu pembelajaran berpandukan nota |
+| **D · Gemini Canvas** | [10-Gemini-Canvas-Guide.md](10-Gemini-Canvas-Guide.md) | Simulasi pembelajaran no-code |
+
+**Nota akaun:** Google mengumumkan peralihan Gems kepada Skills mengikut jenis akaun. Semak panduan dalam Pilihan B; jika menu berbeza, gunakan cara alternatif yang tersedia. Pilihan C dan D mengandungi panduan serta sumber/prompt, bukan notebook atau aplikasi yang telah diterbitkan.
+
 ### Bahan
 | Fail | Kegunaan |
 | --- | --- |
