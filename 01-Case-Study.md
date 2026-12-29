@@ -37,7 +37,8 @@ flowchart TD
  I --> J[Semakan pensyarah]
 ```
 
-## Aktiviti hands-on (cadangan blok 45 minit, bukan tentatif keseluruhan bengkel)
+## Aktiviti hands-on (cadangan blok 45 minit)
+Sesi bengkel berlangsung 2.30–4.00 petang (90 minit); blok demonstrasi SCSC1013 ialah 45 minit dalam sesi tersebut.
 | Minit | Aktiviti | Hasil |
 | --- | --- | --- |
 | 0–15 | Terangkan masalah dan bina NotebookLM dengan nota sumber; semak sumber | Pembantu kursus berpandukan nota |
@@ -54,4 +55,5 @@ flowchart TD
 - Kawalan manusia: adakah laporan ditanda draf dan tidak memberi gred?
 
 Rujukan program: [UTMDX Agentic AI Programme](https://digital.utm.my/agenticai/), 30 Disember 2026. Kajian kes ini merupakan reka bentuk prototaip, bukan kajian empirikal atau platform yang berintegrasi dengan sistem UTM.
+
 

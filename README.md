@@ -7,7 +7,7 @@ Bahan demonstrasi bagi sesi *Membina dan menguji ejen bantuan Pengajaran & Pembe
 
 - Program: [Agentic AI Programme, UTMDX](https://digital.utm.my/agenticai/)
 - Lokasi: Dewan Al Ghazali, Pusat Islam UTM
-- Mula: 2:30 petang
+- Masa: 2.30–4.00 petang (90 minit)
 - Prasyarat: Komputer riba dan akaun Google UTM yang aktif untuk NotebookLM dan Gemini. Akaun ChatGPT adalah pilihan alternatif. Akaun Google peribadi dewasa boleh menggunakan Skills. Tiada API key, kod atau plugin diperlukan.
 
 ### Mula di sini · Bina, Uji, Guna (45 minit)
@@ -48,4 +48,5 @@ Panduan etika: [Garis Panduan KBG dalam P&P UTM, Pekeliling Akademik Bil. 3/2024
 | [06-Agent-Template.md](06-Agent-Template.md) | Templat boleh diadaptasi |
 
 Bahan bengkel demonstrasi; hasil yang dijangka belum merupakan penemuan kajian keberkesanan empirikal.
+
 
