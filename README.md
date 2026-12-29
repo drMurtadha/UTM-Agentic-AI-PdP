@@ -23,17 +23,17 @@ Laluan ChatGPT asal: dalam chat baharu lampirkan [Ejen Tutor Pelajar](02-Student
 ### Apakah yang dibina?
 Prototaip ejen perbualan berpandukan matlamat yang menilai input, memilih tindakan, menyesuaikan petunjuk dan menyemak hasil. Ia tidak menjalankan tugas latar belakang, tidak mengakses LMS dan tidak membuat keputusan akademik secara autonomi.
 
-### Pilihan platform tambahan · Build → Test → Use
+### Pilihan platform tambahan · Bina → Uji → Guna
 Laluan ChatGPT asal kekal sebagai alternatif. Program rasmi [Sesi P&P UTMDX](https://digital.utm.my/agenticai/membina-ejen-bantuan-pengajaran-pembelajaran/) menggunakan Gemini dan NotebookLM. Peserta boleh memilih laluan berikut atau membandingkan platform:
 
 | Platform | Panduan | Hasil peserta |
 | --- | --- | --- |
-| **A · ChatGPT** | Arahan asal di atas | Tutor adaptif dan pembantu diagnostik |
-| **B · Gemini Gems / Skills** | [07-Gemini-Gems-Guide.md](07-Gemini-Gems-Guide.md) | Pilih tutor atau pembantu pensyarah; kedua-duanya jika masa mengizinkan |
-| **C · NotebookLM / Gemini Notebook** | [08-NotebookLM-Guide.md](08-NotebookLM-Guide.md), [09-NotebookLM-Knowledge.md](09-NotebookLM-Knowledge.md) | Pembantu pembelajaran berpandukan nota |
-| **D · Gemini Canvas** | [10-Gemini-Canvas-Guide.md](10-Gemini-Canvas-Guide.md) | Simulasi pembelajaran no-code |
+| **ChatGPT** | Arahan asal di atas | Tutor adaptif dan pembantu diagnostik |
+| **Gemini Gems / Skills** | [07-Gemini-Gems-Guide.md](07-Gemini-Gems-Guide.md) | Pilih tutor atau pembantu pensyarah; kedua-duanya jika masa mengizinkan |
+| **NotebookLM / Gemini Notebook** | [08-NotebookLM-Guide.md](08-NotebookLM-Guide.md), [09-NotebookLM-Knowledge.md](09-NotebookLM-Knowledge.md) | Pembantu pembelajaran berpandukan nota |
+| **Gemini Canvas** | [10-Gemini-Canvas-Guide.md](10-Gemini-Canvas-Guide.md) | Simulasi pembelajaran no-code |
 
-**Nota akaun:** UTM (Workspace Education) menggunakan Gems; akaun peribadi dewasa menggunakan Skills. Peralihan Education dijadualkan tidak lebih awal daripada 1 Jun 2027. Akses bergantung pada tetapan pentadbir. [Rujukan Google](https://support.google.com/gemini/answer/18560919). Pilihan C dan D mengandungi panduan serta sumber/prompt, bukan notebook atau aplikasi yang telah diterbitkan.
+**Nota akaun:** UTM (Workspace Education) menggunakan Gems; akaun peribadi dewasa menggunakan Skills. Peralihan Education dijadualkan tidak lebih awal daripada 1 Jun 2027. Akses bergantung pada tetapan pentadbir. [Rujukan Google](https://support.google.com/gemini/answer/18560919). Panduan NotebookLM dan Canvas mengandungi panduan serta sumber/prompt, bukan notebook atau aplikasi yang telah diterbitkan.
 
 Panduan etika: [Garis Panduan KBG dalam P&P UTM, Pekeliling Akademik Bil. 3/2024](https://utmcdex.utm.my/wp-content/uploads/2024/06/GP-KBG-PP-Terkini-1.pdf).
 

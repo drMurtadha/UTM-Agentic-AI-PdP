@@ -1,12 +1,14 @@
-# Pilihan D · Gemini Canvas
+# Gemini Canvas
 **Aktiviti tambahan: simulasi interaktif two's complement 8-bit**
 
 Ini demonstrasi alat visual no-code yang dibina dengan bantuan AI, bukan ejen tutor autonomi dan bukan integrasi LMS.
 
-## BUILD
+> ℹ️ Tidak perlu mendaftar atau log masuk GitHub; baca sahaja. Butang salin tersedia di [laman bengkel](https://drmurtadha.github.io/UTM-Agentic-AI-PdP/#latihan).
+
+## Bina
 1. Buka [Gemini](https://gemini.google.com/) dengan akaun yang layak.
 2. Buka Canvas dalam chat baharu melalui menu Tools atau Add files, mengikut UI akaun.
-3. Salin prompt berikut. Lampirkan [09-NotebookLM-Knowledge.md](09-NotebookLM-Knowledge.md) sebagai nota jika disokong.
+3. Tekan **Salin prompt Canvas** di [Pusat Prompt](https://drmurtadha.github.io/UTM-Agentic-AI-PdP/#prompt), atau salin prompt berikut. Lampirkan [09-NotebookLM-Knowledge.md](09-NotebookLM-Knowledge.md) sebagai nota jika disokong.
 
 ### Prompt untuk disalin
 > Bina aplikasi simulasi pembelajaran interaktif responsif, satu halaman, untuk topik two's complement signed 8-bit. Gunakan HTML/CSS/JavaScript tanpa backend, API key, library pihak ketiga atau storan data. Sediakan:
@@ -20,7 +22,7 @@ Ini demonstrasi alat visual no-code yang dibina dengan bantuan AI, bukan ejen tu
 
 4. Semak preview dan pembetulan kod berdasarkan ujian di bawah. Jangan terus berkongsi aplikasi yang belum diuji.
 
-## TEST
+## Uji
 | Operand A | Operand B | Hasil 8 bit | Carry-out | Signed overflow |
 | ---: | ---: | --- | ---: | --- |
 | 100 | 50 | 10010110 | 0 | Ya |
@@ -33,7 +35,7 @@ Ini demonstrasi alat visual no-code yang dibina dengan bantuan AI, bukan ejen tu
 
 Semak bahawa 1.5, teks bukan nombor atau nilai di bawah −128 ditolak. Uji di telefon dan komputer. Minta peserta menerangkan dua contoh dengan carry-out dan overflow berbeza. Dokumentasikan setiap kegagalan dan baiki prompt atau kod.
 
-## USE
+## Guna
 Gunakan perkongsian atau export Canvas jika tersedia dan diizinkan akaun. Semak pautan sebagai penerima, pastikan tiada kod yang menghantar input ke perkhidmatan luar. Jika perkongsian tiada, demonstrasikan preview pada komputer pengajar. Aplikasi latihan bukan alat gred rasmi. Jangan memasukkan data sebenar.
 
 ## Rujukan

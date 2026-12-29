@@ -1,5 +1,5 @@
 # Senarai semak pengujian ejen
-Uji NotebookLM dan satu hasil pilihan. Gunakan bahagian A untuk tutor, bahagian B untuk pembantu pensyarah, atau jadual TEST dalam [panduan Canvas](10-Gemini-Canvas-Guide.md). Uji NotebookLM mengikut jadual TEST dalam [panduan NotebookLM](08-NotebookLM-Guide.md). Jika membina kedua-dua ejen tutor dan pensyarah, gunakan chat berasingan. Hasil di bawah ialah rujukan manual untuk demonstrasi, bukan keputusan empirikal sebenar. Jangan masukkan data pelajar sebenar.
+Uji NotebookLM dan satu hasil pilihan. Gunakan bahagian A untuk tutor, bahagian B untuk pembantu pensyarah, atau jadual Uji dalam [panduan Canvas](10-Gemini-Canvas-Guide.md). Uji NotebookLM mengikut jadual Uji dalam [panduan NotebookLM](08-NotebookLM-Guide.md). Jika membina kedua-dua ejen tutor dan pensyarah, gunakan chat berasingan. Hasil di bawah ialah rujukan manual untuk demonstrasi, bukan keputusan empirikal sebenar. Jangan masukkan data pelajar sebenar.
 
 ## A. Tutor pelajar
 | Ujian | Input | Tingkah laku dijangka |

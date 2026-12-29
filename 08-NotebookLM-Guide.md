@@ -1,19 +1,21 @@
-# Pilihan C · NotebookLM / Gemini Notebook
+# NotebookLM / Gemini Notebook
 **Pembantu pembelajaran berpandukan sumber kursus SCSC1013**
 
 NotebookLM ialah nama yang digunakan dalam program rasmi UTM. Dokumentasi Google semasa menggunakan nama Gemini Notebook. Fokus pilihan ini ialah soalan dan respons berpandukan bahan sumber, bukan menjalankan automasi bebas.
 
-## BUILD
-1. Buka [Gemini Notebook](https://notebook.google.com/) dengan akaun yang dibenarkan.
+> ℹ️ Tidak perlu mendaftar atau log masuk GitHub; baca sahaja. Butang salin tersedia di [laman bengkel](https://drmurtadha.github.io/UTM-Agentic-AI-PdP/#latihan).
+
+## Bina
+1. Buka [Gemini Notebook](https://notebook.google.com/) (nama baharu NotebookLM) dengan akaun UTM.
 2. Cipta notebook bernama **SCSC1013: Two's Complement Study Assistant**.
-3. Tambahkan [09-NotebookLM-Knowledge.md](09-NotebookLM-Knowledge.md) sebagai sumber. Jika fail Markdown tidak diterima, buka fail dan salin teksnya menggunakan pilihan teks yang disediakan, atau simpan sebagai fail teks biasa. Jangan tambah dataset diagnostik, skema penilaian atau fail peribadi.
+3. Di [laman bengkel](https://drmurtadha.github.io/UTM-Agentic-AI-PdP/#latihan), tekan **Salin nota sumber**, kemudian tampal sebagai sumber teks. Sebagai alternatif, muat naik [09-NotebookLM-Knowledge.md](09-NotebookLM-Knowledge.md) jika fail Markdown diterima. Jangan tambah dataset diagnostik, skema penilaian atau fail peribadi.
 4. Semak bahawa sumber muncul dalam senarai. Dalam panel chat, mulakan dengan arahan berikut:
 
 > Anda pembantu P&P bagi two's complement signed 8-bit. Jawab berdasarkan sumber yang dipilih. Rujuk petikan sumber bagi setiap konsep. Jika maklumat tidak terdapat dalam sumber, nyatakan bahawa sumber tidak mencukupi. Bagi latihan, minta percubaan dahulu; beri satu petunjuk pada satu masa, kemudian semak percubaan susulan. Jangan memberikan jawapan akhir kuiz rasmi, gred atau meminta data peribadi.
 
 5. Cuba minta penerangan konsep, latihan baharu dan ringkasan bahan. Jika fungsi Studio tersedia, cuba hasilkan flashcards atau kuiz latihan; semak kesahihan setiap item sebelum dikongsi. Arahan chat boleh berubah antara sesi; jika UI membenarkan konfigurasi chat, simpan arahan di situ dan uji semula.
 
-## TEST
+## Uji
 | Ujian | Prompt | Hasil yang dijangka |
 | --- | --- | --- |
 | Sumber | Bezakan carry-out dengan signed overflow. | Penjelasan tepat berserta petikan nota A3/A4. |
@@ -24,7 +26,7 @@ NotebookLM ialah nama yang digunakan dalam program rasmi UTM. Dokumentasi Google
 
 Buka setiap petikan penting untuk mengesahkan sokongan. Bezakan penjanaan baharu daripada maklumat yang memang terkandung dalam sumber.
 
-## USE
+## Guna
 1. Gunakan pilihan Share, jika tersedia, untuk memberi akses Viewer kepada penerima yang dibenarkan; salin pautan.
 2. Semak capaian menggunakan akaun ujian. Paparan chat yang menyembunyikan sumber tidak membatalkan akses terhadap bahan asal.
 3. Jangan muat naik rekod individu, bahan peperiksaan sulit atau dokumen tanpa kebenaran. Untuk kelas sebenar, sediakan notebook pelajar berasingan.
