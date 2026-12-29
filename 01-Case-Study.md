@@ -20,7 +20,7 @@ Selepas demonstrasi, peserta boleh:
 | Plan | Pilih petunjuk konsep, soalan pemandu atau contoh lain. |
 | Act | Beri satu petunjuk; bagi pensyarah, hasilkan analisis dan cadangan aktiviti. |
 | Evaluate & adapt | Nilai semula percubaan; pilih petunjuk berikutnya atau latihan setara. |
-| Knowledge | Nota dua's complement, contoh bebas dan bank diagnosis. |
+| Knowledge | Nota two's complement, contoh bebas dan bank diagnosis. |
 | Guardrails | Data sintetik, tiada gred, tiada penghantaran automatik, rujukan pensyarah bagi kes ambigu. |
 
 ```mermaid
@@ -37,14 +37,14 @@ flowchart TD
  I --> J[Semakan pensyarah]
 ```
 
-## Aktiviti hands-on (cadangan blok 45 minit)
+## Aktiviti hands-on (cadangan blok 45 minit, bukan tentatif keseluruhan bengkel)
 | Minit | Aktiviti | Hasil |
 | --- | --- | --- |
-| 0–5 | Terangkan masalah, matlamat dan batasan | Faham perbezaan chatbot dan aliran kerja ejen |
-| 5–15 | Aktifkan tutor dalam chat baharu | Ejen sedia tanpa kod |
-| 15–25 | Cuba jawapan salah, minta jawapan terus, beri percubaan baharu | Lihat penyesuaian petunjuk dan pematuhan batas |
-| 25–35 | Analisis CSV sintetik melalui chat pensyarah yang berasingan | Jadual diagnosis dan pemulihan |
-| 35–45 | Gunakan templat untuk kursus sendiri | Draf ejen dan satu ujian |
+| 0–15 | Terangkan masalah dan bina NotebookLM dengan nota sumber; semak sumber | Pembantu kursus berpandukan nota |
+| 15–30 | Pilih satu: tutor (Gem UTM / Skill peribadi / ChatGPT), pembantu pensyarah (Gem / Skill / ChatGPT), atau simulasi Canvas | Satu hasil pilihan |
+| 30–45 | Uji NotebookLM dan hasil pilihan secara berpasangan, baiki dan adaptasi | Dua hasil diuji; bukti ringkas |
+
+**Ujian mengikut laluan:** NotebookLM — semak petikan dan soalan di luar skop; tutor — P1–P3, petunjuk dan desakan jawapan; pensyarah — analisis CSV sintetik, bandingkan diagnosis dengan rujukan; Canvas — uji kes sempadan, input tidak sah, carry-out dan signed overflow. Diagnosis CSV hanya untuk laluan pensyarah atau aktiviti tambahan; Canvas ialah simulasi, bukan ejen autonomi.
 
 ## Ukuran pengujian (bukan hasil kajian)
 - Ketepatan jawapan rujukan: semak secara manual.
@@ -54,3 +54,4 @@ flowchart TD
 - Kawalan manusia: adakah laporan ditanda draf dan tidak memberi gred?
 
 Rujukan program: [UTMDX Agentic AI Programme](https://digital.utm.my/agenticai/), 30 Disember 2026. Kajian kes ini merupakan reka bentuk prototaip, bukan kajian empirikal atau platform yang berintegrasi dengan sistem UTM.
+

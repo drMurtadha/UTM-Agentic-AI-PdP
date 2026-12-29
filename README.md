@@ -8,15 +8,15 @@ Bahan demonstrasi bagi sesi *Membina dan menguji ejen bantuan Pengajaran & Pembe
 - Program: [Agentic AI Programme, UTMDX](https://digital.utm.my/agenticai/)
 - Lokasi: Dewan Al Ghazali, Pusat Islam UTM
 - Mula: 2:30 petang
-- Prasyarat: Akaun ChatGPT dan komputer riba. Tiada API key, kod atau plugin diperlukan.
+- Prasyarat: Komputer riba dan akaun Google UTM yang aktif untuk NotebookLM dan Gemini. Akaun ChatGPT adalah pilihan alternatif. Akaun Google peribadi dewasa boleh menggunakan Skills. Tiada API key, kod atau plugin diperlukan.
 
-### Mula di sini
-1. Baca [kajian kes dan aliran kerja](01-Case-Study.md).
-2. Buka [Ejen Tutor Pelajar](02-Student-Tutor.md), pilih **Raw** atau muat turun fail Markdown. Dalam chat baharu ChatGPT, lampirkan fail dan taip **Aktifkan ejen tutor**.
-3. Cuba latihan P1–P3; beri langkah yang salah dahulu, kemudian betulkan mengikut petunjuk.
-4. Buka chat baharu yang berasingan. Lampirkan [Ejen Pembantu Pensyarah](03-Lecturer-Assistant.md) dan [data sintetik](04-Synthetic-Dataset.csv). Taip **Analisis data demonstrasi**.
-5. Bandingkan hasil dengan [senarai semak dan hasil jangkaan](05-Testing-Checklist.md).
-6. Adaptasi [templat ejen](06-Agent-Template.md) kepada kursus masing-masing.
+### Mula di sini · Bina, Uji, Guna (45 minit)
+1. **0–15 minit:** Bina pembantu kursus [NotebookLM](08-NotebookLM-Guide.md) menggunakan [nota sumber](09-NotebookLM-Knowledge.md).
+2. **15–30 minit:** Pilih satu hasil: tutor atau pembantu pensyarah menggunakan Gemini (Gems untuk UTM; Skills untuk akaun peribadi dewasa), ChatGPT, atau simulasi Gemini Canvas.
+3. **30–45 minit:** Uji NotebookLM dan hasil pilihan bersama rakan, rekod bukti dalam [senarai semak](05-Testing-Checklist.md), baiki dan sesuaikan [templat](06-Agent-Template.md) kepada kursus sendiri.
+4. Tutor: P1–P3; pembantu pensyarah: analisis CSV sintetik; Canvas: jadual kes ujian; NotebookLM: petikan dan soalan di luar skop.
+
+Laluan ChatGPT asal: dalam chat baharu lampirkan [Ejen Tutor Pelajar](02-Student-Tutor.md), taip **Aktifkan ejen tutor**. Untuk diagnosis, dalam chat berasingan lampirkan [Ejen Pembantu Pensyarah](03-Lecturer-Assistant.md) dan [CSV](04-Synthetic-Dataset.csv); taip **Analisis data demonstrasi**. Membina kedua-dua ejen ChatGPT ialah aktiviti tambahan, bukan syarat blok 45 minit.
 
 > Semua soalan, jawapan dan ID dalam bahan demonstrasi ialah contoh latihan atau data sintetik, bukan rekod atau skema peperiksaan sebenar. Jangan muat naik data peribadi atau bahan penilaian sulit. Tutor berasaskan arahan tidak menjamin kerahsiaan jawapan. Pensyarah bertanggungjawab terhadap penilaian akademik.
 
@@ -24,16 +24,18 @@ Bahan demonstrasi bagi sesi *Membina dan menguji ejen bantuan Pengajaran & Pembe
 Prototaip ejen perbualan berpandukan matlamat yang menilai input, memilih tindakan, menyesuaikan petunjuk dan menyemak hasil. Ia tidak menjalankan tugas latar belakang, tidak mengakses LMS dan tidak membuat keputusan akademik secara autonomi.
 
 ### Pilihan platform tambahan · Build → Test → Use
-Laluan ChatGPT di atas kekal tersedia sebagai Pilihan A. Program rasmi [Sesi P&P UTMDX](https://digital.utm.my/agenticai/membina-ejen-bantuan-pengajaran-pembelajaran/) menggunakan Gemini dan NotebookLM. Peserta boleh memilih laluan berikut atau membandingkan platform:
+Laluan ChatGPT asal kekal sebagai alternatif. Program rasmi [Sesi P&P UTMDX](https://digital.utm.my/agenticai/membina-ejen-bantuan-pengajaran-pembelajaran/) menggunakan Gemini dan NotebookLM. Peserta boleh memilih laluan berikut atau membandingkan platform:
 
 | Platform | Panduan | Hasil peserta |
 | --- | --- | --- |
 | **A · ChatGPT** | Arahan asal di atas | Tutor adaptif dan pembantu diagnostik |
-| **B · Gemini Gems / Skills** | [07-Gemini-Gems-Guide.md](07-Gemini-Gems-Guide.md) | Dua ejen yang dibina dan diuji secara berasingan |
+| **B · Gemini Gems / Skills** | [07-Gemini-Gems-Guide.md](07-Gemini-Gems-Guide.md) | Pilih tutor atau pembantu pensyarah; kedua-duanya jika masa mengizinkan |
 | **C · NotebookLM / Gemini Notebook** | [08-NotebookLM-Guide.md](08-NotebookLM-Guide.md), [09-NotebookLM-Knowledge.md](09-NotebookLM-Knowledge.md) | Pembantu pembelajaran berpandukan nota |
 | **D · Gemini Canvas** | [10-Gemini-Canvas-Guide.md](10-Gemini-Canvas-Guide.md) | Simulasi pembelajaran no-code |
 
-**Nota akaun:** Google mengumumkan peralihan Gems kepada Skills mengikut jenis akaun. Semak panduan dalam Pilihan B; jika menu berbeza, gunakan cara alternatif yang tersedia. Pilihan C dan D mengandungi panduan serta sumber/prompt, bukan notebook atau aplikasi yang telah diterbitkan.
+**Nota akaun:** UTM (Workspace Education) menggunakan Gems; akaun peribadi dewasa menggunakan Skills. Peralihan Education dijadualkan tidak lebih awal daripada 1 Jun 2027. Akses bergantung pada tetapan pentadbir. [Rujukan Google](https://support.google.com/gemini/answer/18560919). Pilihan C dan D mengandungi panduan serta sumber/prompt, bukan notebook atau aplikasi yang telah diterbitkan.
+
+Panduan etika: [Garis Panduan KBG dalam P&P UTM, Pekeliling Akademik Bil. 3/2024](https://utmcdex.utm.my/wp-content/uploads/2024/06/GP-KBG-PP-Terkini-1.pdf).
 
 ### Bahan
 | Fail | Kegunaan |
@@ -46,3 +48,4 @@ Laluan ChatGPT di atas kekal tersedia sebagai Pilihan A. Program rasmi [Sesi P&P
 | [06-Agent-Template.md](06-Agent-Template.md) | Templat boleh diadaptasi |
 
 Bahan bengkel demonstrasi; hasil yang dijangka belum merupakan penemuan kajian keberkesanan empirikal.
+
